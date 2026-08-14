@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ask-human",
+  "version": "0.1.0",
+  "description": "Request an ordinary human decision or missing non-secret information through AskHuman.",
+  "author": {
+    "name": "megamen32",
+    "url": "https://github.com/megamen32"
+  },
+  "repository": "https://github.com/megamen32/ask-human-plugin",
+  "license": "MIT",
+  "keywords": ["human-in-the-loop", "decision", "blocking", "mcp"]
+}
